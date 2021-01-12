@@ -1,4 +1,4 @@
-# Lesson 1
+# Lesson 1 -- Intro and SCADA
 
 ## Introduction
 
@@ -31,7 +31,7 @@ Supervisory Control and Data Acquisition (SCADA) systems are made up of instrume
 
 ## SCADA -- HMI
 
-![A Human Machine Interface](images/HMI.png)
+![A Human Machine Interface](../images/HMI.png)
 
 <!--
 Human Machine interface (HMI). An HMI is the interface between the operator and the SCADA system. It provides graphical and textual displays that facilitates the control and the operation of the system. Further the HMI provides the operator critical alerts and insights depicting the status of the system. An example HMI is shown in Figure 1.
@@ -47,7 +47,7 @@ Data Historian. A Data Historian is simply a database of events and information 
 
 ## SCADA -- Master Terminal Unit
 
-![A Master Terminal Unit](images/MTU.png)
+![A Master Terminal Unit](../images/MTU.png)
 
 <!--
 
@@ -57,7 +57,7 @@ Master Terminal Unit (MTU). An MTU is the main controller of the system. It faci
 
 ## SCADA -- Remote Terminal Unit
 
-![A Remote Terminal Unit](images/RTU.png)
+![A Remote Terminal Unit](../images/RTU.png)
 
 <!--
 Remote Terminal Unit (RTU). An RTU acts as the interface between the MTU and the other field devices such as the IEDs, PACs, PLCs and sensors. Typically, the RTU gathers information from field devices and stores them until such time when the MTU requires those data. An example RTU controlled by a cellular broadband modem by the MTU is shown in Figure 3.
@@ -65,7 +65,7 @@ Remote Terminal Unit (RTU). An RTU acts as the interface between the MTU and the
 
 ## SCADA -- Programmable Logic Controller
 
-![A Programmable Logic Controller](images/PLC.png)
+![A Programmable Logic Controller](../images/PLC.png)
 
 <!--
 
@@ -86,7 +86,7 @@ Programmable Automation Controller (PAC). A PAC is very similar to the PLC but c
 
 ## SCADA -- Intelligent Electronic Device
 
-![An Intelligent Electronic Device](images/IED.png)
+![An Intelligent Electronic Device](../images/IED.png)
 
 <!--
 
@@ -96,7 +96,7 @@ Intelligent Electronic Device (IED). An IED facilitates the communication betwee
 
 ## System Layout
 
-![An Example System Layout](images/layout.png)
+![An Example System Layout](../images/layout.png)
 
 <!--
 
@@ -107,7 +107,7 @@ An example SCADA System layout depicted in Figure 6 shows the components and gen
 
 ## ISA95
 
-![The ISA95 Layers of an SCADA System](images/ISA95.png)
+![The ISA95 Layers of an SCADA System](../images/ISA95.png)
 
 * Production and Control Processes
 * Supervision and Monitoring
@@ -156,7 +156,7 @@ Note: Copy of the document is found in the resources folder.re installed to prov
 
 ## Perdue Model
 
-![Perdue Model](images/perdue.jpg)
+![Perdue Model](../images/perdue.jpg)
 
 ## Supplemental Reading
 
