@@ -82,12 +82,12 @@ Software (open source software): PLCOpen Editor, OpenPLC, AdvancedHMI, Visual St
 ## Evaluation
 
 
-| Item   | Number | Weight | Time       |
-|--------|--------|--------|------------|
-| Quizes | 6      | 18%    | 15 Min     |
-| Exams  | 3      | 45%    | 50 Min     |
-| Lab    | 5      | 25%    | self-paced |
-| Paper  | 2      | 12%    | self-paced |
+| Item    | Number | Weight | Time       |
+|---------|--------|--------|------------|
+| Quizzes | 6      | 18%    | 15 Min     |
+| Exams   | 3      | 45%    | 50 Min     |
+| Lab     | 5      | 25%    | self-paced |
+| Paper   | 2      | 12%    | self-paced |
 
 
 ### Labs
