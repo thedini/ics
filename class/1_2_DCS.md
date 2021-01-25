@@ -54,7 +54,7 @@ In Figure 7, the field control devices include a PLC, a process controller, a si
 -->
 ## DCS Implementation
 
-![DCS Diagram](DCS.png)
+![DCS Diagram](../DCS.png)
 
 
 ## SCADA vs DCS -- Similarities
