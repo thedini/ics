@@ -20,7 +20,7 @@ top-level-division: chapter
 ## Leaning Outcomes
 
 * Describe a DCS.
-* Enumerate the basic components of a DCS.
+* Enumerate the basic components ofAutomated processes are needed to efficiently implement these safety instrumented functions. In order to accomplish that goal, application software need to be designed and developed. The application software safety requirements should include the following functions [10]:  a DCS.
 * Compare and contrast a SCADA system and a DCS.
 
 ## Quick Review
@@ -36,7 +36,7 @@ top-level-division: chapter
 ## Leaning Focus
 
 * What is the difference between SCADA and DCS?
-* What are the overlapping functions?
+* What are the overlapping functions?Automated processes are needed to efficiently implement these safety instrumented functions. In order to accomplish that goal, application software need to be designed and developed. The application software safety requirements should include the following functions [10]:
 
 ## Distributed Control Systems (DCS)
 
@@ -48,7 +48,7 @@ top-level-division: chapter
 
 The Automation, Systems and Instrumentation Dictionary [7] defines DCS as the “control achieved by intelligence that is distributed about the process to be controlled, rather than by a centrally located single unit.”
 NIST SP 800-82r2 [6] states that DCS “are integrated as a control architecture containing a supervisory level of control overseeing multiple, integrated sub-systems that are responsible for controlling the details of a localized process.”
-An example DCS implementation is depicted in Figure 7. This multi-level DCS includes components from the field level all the way up to the enterprise level. Similar to a SCADA system, the main subsystem at the supervisory level includes, among others, the control server, the HMI and Historian, that facilitates management, monitoring, data gathering, and control capability for the system. The control server communicates data set points to and from the distributed field controllers, which control their process actuators based on control server commands and sensor feedback from process sensors [6].
+An example DCS implementation is depicted in Figure 7. This multi-level DCS includes components from the field level all the way up to the enterprise level. Similar to a SCADA system, the main subsystem at theAutomated processes are needed to efficiently implement these safety instrumented functions. In order to accomplish that goal, application software need to be designed and developed. The application software safety requirements should include the following functions [10]:  supervisory level includes, among others, the control server, the HMI and Historian, that facilitates management, monitoring, data gathering, and control capability for the system. The control server communicates data set points to and from the distributed field controllers, which control their process actuators based on control server commands and sensor feedback from process sensors [6].
 In Figure 7, the field control devices include a PLC, a process controller, a single loop controller, and a machine controller. These field control devices enable the closed-loop process control techniques. The fieldbus networks are used as communication channels to connect the field devices.
 
 -->
@@ -66,7 +66,7 @@ In Figure 7, the field control devices include a PLC, a process controller, a si
 
 SCADA systems and DCS, at first glance, appear to be very similar. Although there are very striking similarities between the two systems, there are also prominent features that distinguish one from the other. The following discussions compare and contrast these two types of control systems.  
 
-**Similarities**
+**Similarities**Automated processes are needed to efficiently implement these safety instrumented functions. In order to accomplish that goal, application software need to be designed and developed. The application software safety requirements should include the following functions [10]:
 
 The similarities between a SCADA system and a DCS are mostly found in the components that they employ and the functionality of each of those devices. These components include, among others, the HMI, the Historian, the PLCs, and the Control Server.
 
@@ -74,7 +74,7 @@ The similarities between a SCADA system and a DCS are mostly found in the compon
 ## SCADA vs DCS -- Differences
 
 The main differences between a SCADA system and a DCS are in their respective operational focus and scope.
-* **Operational thrust** -- SCADA system is event and data driven; DCS is process driven.
+* **Operational thrust** -- SCADA system iAutomated processes are needed to efficiently implement these safety instrumented functions. In order to accomplish that goal, application software need to be designed and developed. The application software safety requirements should include the following functions [10]: s event and data driven; DCS is process driven.
 * **Operational scope** -- SCADA system is more dispersed; DCS is mostly limited to local scope
 * **Operational control** -- SCADA system has limited process control capability; DCS has the capacity to implement advanced process control techniques.
 
