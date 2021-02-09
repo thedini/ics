@@ -20,7 +20,7 @@ top-level-division: chapter
 ## Leaning Outcomes
 
 * Describe a DCS.
-* Enumerate the basic components ofAutomated processes are needed to efficiently implement these safety instrumented functions. In order to accomplish that goal, application software need to be designed and developed. The application software safety requirements should include the following functions [10]:  a DCS.
+* Enumerate the basic components of Automated processes are needed to efficiently implement these safety instrumented functions. In order to accomplish that goal, application software need to be designed and developed. The application software safety requirements should include the following functions [10]:  a DCS.
 * Compare and contrast a SCADA system and a DCS.
 
 ## Quick Review
@@ -54,7 +54,7 @@ In Figure 7, the field control devices include a PLC, a process controller, a si
 -->
 ## DCS Implementation
 
-![DCS Diagram](../DCS.png)
+![DCS Diagram](DCS.png)
 
 
 ## SCADA vs DCS -- Similarities
@@ -107,3 +107,10 @@ Read [NIST 800-82](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP
 
 * S. A. Dadenkov, A. N. Kamenskikh and E. L. Kon, "Algorithm for design fieldbus infrastructure of DCS design of fieldbus-network," 2017 XX IEEE International Conference on Soft Computing and Measurements (SCM), St. Petersburg, 2017, pp. 213-216.
 * G. Kolmare, P. Bhase and A. Deshpande, "Development of control system for an acid solution formation plant using DCS," 2016 International Conference on Computing, Communication and Automation (ICCCA), Noida, 2016, pp. 977-981.
+
+## Creative Commons
+
+![Creative Commons](cc.png)
+
+Originally by: Eman El-sheikh via Clark.center
+Adapted for use at the US Coast Guard Academy

@@ -131,3 +131,10 @@ Read [NIST 800-82](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP
 E. Jharko and E. Sakrutina, "On creating safety control systems for high operation risk plants," 2016 International Siberian Conference on Control and Communications (SIBCON), Moscow, 2016, pp. 1-6.
 
 P. D. Lalwani, P. Dutta, H. K. Patel, N. Rastogi and K. K. Gotewal, "Advanced safety control system for industrial articulated robots," 2017 International conference of Electronics, Communication and Aerospace Technology (ICECA), COIMBATORE, India, 2017, pp. 241-245.
+
+## Creative Commons
+
+![Creative Commons](cc.png)
+
+Originally by: Eman El-sheikh via Clark.center
+Adapted for use at the US Coast Guard Academy

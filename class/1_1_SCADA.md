@@ -194,3 +194,10 @@ Note: Copy of the document is found in the resources folder.re installed to prov
 * [5] Krutz, Ronald, Industrial Automation and Control System Security Principles Protecting the Critical Infrastructure, 2nd Edition. International Society of Automation (ISA). Research Triangle Park, NC. 2017.
 * [6] Stouffer, K. V. Pilitteri, S. Lightman, M. Abrams, and A. Hahn, “Guide to Industrial Control Systems (ICS) Security.” NIST Special Publication 800-82rev2. National Institute of Standards and Technology, U.S. Department of Commerce. Website: http://dx.doi.org/10.6028/NIST.SP.800-82r2. May, 2015.
 -->
+
+## Creative Commons
+
+![Creative Commons](cc.png)
+
+Originally by: Eman El-sheikh via Clark.center
+Adapted for use at the US Coast Guard Academy
