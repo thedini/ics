@@ -19,5 +19,15 @@ top-level-division: chapter
 
 ## Learning Outcomes
 
+* Describe an HMI.
+* Describe a Data Historian.
+* List the applications of a Data Historian.
+* List the advantages of a commercial off-the-shelf Data Historian.
 
 ## Warm Up
+
+* What is an HMI? What is a Data Historian?
+* What are the main applications of a Data Historian?
+* What are the advantages of acquiring a commercial off-the-shelf Data Historian over an in-house developed system?
+
+<!

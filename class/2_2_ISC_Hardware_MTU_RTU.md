@@ -21,6 +21,7 @@ top-level-division: chapter
 ## Learning Outcomes
 
 Upon completion of this lesson, students should be able to:
+
 * Describe an MTU and an RTU
 * Describe the functions of an MTU and an RTU
 * Describe the properties of an RTU
@@ -29,6 +30,7 @@ Upon completion of this lesson, students should be able to:
 ## Warm up
 
 Consider the following questions:
+
 * What is an MTU? What is an RTU?
 * What are the components of an MTU? an RTU?
 * What are the properties of an RTU?
