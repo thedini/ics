@@ -41,7 +41,7 @@ Consider the following questions:
 * Facilitates a two-way data communication and control of field devices
 * Two basic components: a Human Machine Interface (HMI) and a Communication Controller
 
-![MTU](MTU.png)
+![MTU](../MTU.png)
 
 <!--
 
@@ -75,6 +75,10 @@ The RTU on the right is controlled by a 900-Mhz radio transceiver.
 
 -->
 
+## RTU
+
+![RTU](../RTU.png)
+
 ## RTU Functions
 
 * Actuate
@@ -87,15 +91,15 @@ The RTU on the right is controlled by a 900-Mhz radio transceiver.
 
 The basic functions of a typically RTU include the following:
 
-Actuate. The RTU would set into motion the intended action by a field device such as an actuator, a relay, or motor.
+* **Actuate** - The RTU would set into motion the intended action by a field device such as an actuator, a relay, or motor.
 
-Measure. The measurement function may involve process variables such as temperatures, pressure, volume, etc.
+* **Measure** - The measurement function may involve process variables such as temperatures, pressure, volume, etc.
 
-Collect. The RTU is used in the collection of data from field devices and equipment.
+* **Collect** - The RTU is used in the collection of data from field devices and equipment.
 
-Detect. The detection function of an RTU may coincide with the measurement function. For instance, in the monitoring of liquid level, the level is constantly measured and monitored which, in turn, triggers the detection of reaching the threshold value. At other instances, it can simply be a triggering mechanism built-in the RTU to detect motion, vibration, smoke or fire.
+* **Detect** - The detection function of an RTU may coincide with the measurement function. For instance, in the monitoring of liquid level, the level is constantly measured and monitored which, in turn, triggers the detection of reaching the threshold value. At other instances, it can simply be a triggering mechanism built-in the RTU to detect motion, vibration, smoke or fire.
 
-Communicate. Perhaps the most important function of an RTU is to communicate or transfer information to the MTU. This information may include, among others, measurement data, event logs, and equipment statuses.
+* **Communicate** - Perhaps the most important function of an RTU is to communicate or transfer information to the MTU. This information may include, among others, measurement data, event logs, and equipment statuses.
 -->
 
 ## RTU Properties
@@ -114,14 +118,22 @@ Communicate. Perhaps the most important function of an RTU is to communicate or 
 
 An RTU, being predominantly a field device, must be designed and built with the following indispensable properties:
 
-Ruggedness. An RTU must be able to withstand tough conditions and a harsh environment that are induced by man or nature.
-Flexibility. An RTU must be flexible enough to adapt to any available communication protocol.
-Cost Effectiveness. The cost of an RTU and its associated deployment must be justified by a reasonable Return of Investment (ROI).
+* **Ruggedness** - An RTU must be able to withstand tough conditions and a harsh environment that are induced by man or nature.
+* **Flexibility** - An RTU must be flexible enough to adapt to any available communication protocol.
+* **Cost Effectiveness** - The cost of an RTU and its associated deployment must be justified by a reasonable Return of Investment (ROI).
 Secure Transmission. Data transmitted by the RTU from the field must uphold the three tenets of information security: confidentiality, integrity, and availability.
-Sufficient Storage. An RTU must have sufficient storage capacity to be able to store process data in cases of communication downtime and processing delay.
+* **Sufficient Storage** - An RTU must have sufficient storage capacity to be able to store process data in cases of communication downtime and processing delay.
 Speed and Robustness in Communication. An RTU must be configured with a robust communication capability. In addition, a high communication speed is desirable for real-time processing.
-Low Maintenance. Due to its remote location, an RTU must be built with very little need for periodic maintenance and field inspections.
-Data Annotation. An RTU must be capable of data annotation or labeling in order for the Main Terminal Unit (MTU) to properly distinguish each data item.
-Power Resilience. An RTU must be supported by backup power to be able to remain in operating mode in cases of primary power failure. This can be accomplished by portable batteries or solar power.
+* **Low Maintenance** - Due to its remote location, an RTU must be built with very little need for periodic maintenance and field inspections.
+* **Data Annotation** - An RTU must be capable of data annotation or labeling in order for the Main Terminal Unit (MTU) to properly distinguish each data item.
+* **Power Resilience** - An RTU must be supported by backup power to be able to remain in operating mode in cases of primary power failure. This can be accomplished by portable batteries or solar power.
 
 -->
+
+## References
+
+* A. I. Gunawan, P. E. S. Sanjaya, B. Sumantri, C. Wiryono and A. Hendrawan, "PLC-based control system for Lube oil system and gland steam condenser system on steam turbine," 2017 International Electronics Symposium on Engineering Technology and Applications (IES-ETA), Surabaya, Indonesia, 2017, pp. 171-178.
+
+* K. Yau, K. P. Chow, S. M. Yiu and C. F. Chan, "Detecting anomalous behavior of PLC using semi-supervised machine learning," 2017 IEEE Conference on Communications and Network Security (CNS), Las Vegas, NV, USA, 2017, pp. 580-585.
+
+* A. Kaur and D. Bansal, "Monitoring and controlling of continue furnace line using PLC and SCADA," 2016 5th International Conference on Wireless Networks and Embedded Systems (WECON), Rajpura, 2016, pp. 1-5.
