@@ -3,7 +3,7 @@ title: "Cyber Physical Systems"
 author: "Constantine Macris"
 date: "11JAN2021"
 subject: "Intro & SCADA"
-subtitle: "Class 1"
+subtitle: "Class 1-1"
 titlepage: true
 titlepage-color: "3C9F53"
 titlepage-text-color: "FFFFFF"

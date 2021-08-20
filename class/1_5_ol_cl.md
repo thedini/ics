@@ -3,7 +3,7 @@ title: "Cyber Physical Systems"
 author: "Constantine Macris"
 date: "8FEB2021"
 subject: "Open Loop vs Closed Loop Systems"
-subtitle: "Class 5"
+subtitle: "Class 1-5"
 titlepage: true
 titlepage-color: "3C9F53"
 titlepage-text-color: "FFFFFF"

@@ -3,7 +3,7 @@ title: "Cyber Physical Systems"
 author: "Constantine Macris"
 date: "25JAN2021"
 subject: "Safety Systems"
-subtitle: "Class 3"
+subtitle: "Class 1-3"
 titlepage: true
 titlepage-color: "3C9F53"
 titlepage-text-color: "FFFFFF"

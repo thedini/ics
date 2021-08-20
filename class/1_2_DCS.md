@@ -3,7 +3,7 @@ title: "Cyber Physical Systems"
 author: "Constantine Macris"
 date: "19JAN2021"
 subject: "Distributed Control Systems"
-subtitle: "Class 2"
+subtitle: "Class 1-2"
 titlepage: true
 titlepage-color: "3C9F53"
 titlepage-text-color: "FFFFFF"

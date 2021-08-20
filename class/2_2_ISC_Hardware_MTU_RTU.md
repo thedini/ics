@@ -3,7 +3,7 @@ title: "Cyber Physical Systems"
 author: "Constantine Macris"
 date: "TBD"
 subject: "Industrial Control System Hardware -- MTU/RTU"
-subtitle: "Class 8"
+subtitle: "Class 2-2"
 titlepage: true
 titlepage-color: "3C9F53"
 titlepage-text-color: "FFFFFF"

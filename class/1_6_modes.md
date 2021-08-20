@@ -3,7 +3,7 @@ title: "Cyber Physical Systems"
 author: "Constantine Macris"
 date: "TBS"
 subject: "Modes and Types of ICS Systems"
-subtitle: "Class 6"
+subtitle: "Class 1-6"
 titlepage: true
 titlepage-color: "3C9F53"
 titlepage-text-color: "FFFFFF"

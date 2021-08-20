@@ -3,7 +3,7 @@ title: "Cyber Physical Systems"
 author: "Constantine Macris"
 date: "1FEB2021"
 subject: "IT vs OT"
-subtitle: "Class 4"
+subtitle: "Class 1-4"
 titlepage: true
 titlepage-color: "3C9F53"
 titlepage-text-color: "FFFFFF"

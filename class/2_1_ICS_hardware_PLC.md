@@ -3,7 +3,7 @@ title: "Cyber Physical Systems"
 author: "Constantine Macris"
 date: "TBD"
 subject: "Industrial Control System Hardware -- PLC"
-subtitle: "Class 7"
+subtitle: "Class 2-1"
 titlepage: true
 titlepage-color: "3C9F53"
 titlepage-text-color: "FFFFFF"
