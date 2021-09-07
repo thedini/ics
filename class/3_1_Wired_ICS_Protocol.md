@@ -103,7 +103,7 @@ The application layer fragments a message depending on the receiver’s buffer s
 
 <!--
 
-ModBus. This is a proprietary serial communications protocol originally published by Modicon (now Schneider Electric). It is used with programmable logic controllers (PLCs). Modbus, the most widely deployed ICS protocol, is an application layer messaging protocol. Transactions can either be a query/response type, where only a single slave is addressed, or a broadcast/no response type where all slaves are addressed.
+This is a proprietary serial communications protocol originally published by Modicon (now Schneider Electric). It is used with programmable logic controllers (PLCs). Modbus, the most widely deployed ICS protocol, is an application layer messaging protocol. Transactions can either be a query/response type, where only a single slave is addressed, or a broadcast/no response type where all slaves are addressed.
 
 -->
 
@@ -116,9 +116,9 @@ ModBus. This is a proprietary serial communications protocol originally publishe
 <!--
 
 The three major implementations of Modbus include:
-        ◦ Modbus Plus - a high speed token passing network;
-        ◦ Asynchronous serial communication; and
-        ◦ Modbus TCP – TCP/IP over Ethernet encapsulation.
+* Modbus Plus - a high speed token passing network;
+* Asynchronous serial communication; and
+* Modbus TCP – TCP/IP over Ethernet encapsulation.
 
 The Modbus protocol specifies the Protocol Data Unit (PDU), which is comprised by the function code and the data field, and is independent of the underlying communication layers.
 

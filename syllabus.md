@@ -1,7 +1,7 @@
 ---
 title: "Cyber Physical Systems"
 author: "Constantine Macris"
-date: "ENTER DATE"
+date: "Fall 2021"
 subject: "Cyber Physical Systems "
 subtitle: "Syllabus"
 titlepage: true
@@ -25,6 +25,7 @@ This course requires no prior knowledge of Industrial Control Systems. However, 
 ### Length of Completion
 
 48 contact hours
+3 Credits
 
 ### Level of Instruction
 
@@ -82,12 +83,12 @@ Software (open source software): PLCOpen Editor, OpenPLC, AdvancedHMI, Visual St
 ## Evaluation
 
 
-| Item    | Number | Weight | Time       |
-|---------|--------|--------|------------|
-| Quizzes | 6      | 18%    | 15 Min     |
-| Exams   | 3      | 45%    | 50 Min     |
-| Lab     | 5      | 25%    | self-paced |
-| Paper   | 2      | 12%    | self-paced |
+| Item     | Number | Weight | Time       |
+|----------|--------|--------|------------|
+| Quizzes  | 6-8    | 18%    | 15 Min     |
+| Exams    | 3      | 45%    | 50 Min     |
+| Lab      | 5-8    | 25%    | self-paced |
+| Response |        | 12%    | self-paced |
 
 
 ### Labs
@@ -197,6 +198,19 @@ This module is comprised of the following lessons:
 * Lesson 1 HMI Objectives and Components
 * Lesson 2 HMI Design Principles and Guidelines
 * Lesson 3 HMI Implementation
+
+## Module 7:
+
+Maritime ICS (10 hours)
+
+This module covers an introduction to Maritime Industrial Control Systems. The primary focus of this module is to provide a solid understanding of what systems are found onboard boats and ships and how they are networked including GPS, NMEA2000, NMEA0183.
+
+This module is comprised of the following lessons:
+
+* Lesson 1 Intro to Marine Electronics
+* Lesson 2 NMEA 2000 Overview
+* Lesson 3 NEMA 2000 and CAN
+* Lesson 4 NMEA 2000 Decoding
 
 ## Creative Commons
 

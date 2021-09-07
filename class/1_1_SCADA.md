@@ -1,7 +1,7 @@
 ---
 title: "Cyber Physical Systems"
 author: "Constantine Macris"
-date: "11JAN2021"
+date: "25 AUG 2021"
 subject: "Intro & SCADA"
 subtitle: "Class 1-1"
 titlepage: true
@@ -20,7 +20,7 @@ top-level-division: chapter
 
 ## Introduction
 
-* What damage can your home computer or a business information system?
+* What damage can your home computer or a business information system cause?
 
 <!--
 Disruptions of information technology in our critical infrastructures such as power generation systems, transportation systems, drinking water and waste treatment systems, and defense systems, to name a few, can cause a serious damage to our economy and well-being. In a recent study [4] conducted by the United States Government Accountability Office (GAO) on critical infrastructure protection, the lessons learned from the first Cyber Storm [3] exercise have yet to be fully addressed. In October, 1997, the report of the President’s Commission on Critical Infrastructure Protection acknowledged that, due to the increasing dependence on information and communication systems, there is a widespread capability for hackers to exploit critical infrastructure vulnerabilities [1]. Further, the report argued the urgent need for federal investment in critical infrastructure protection research and development. In October 2001, the Bush administration created the President’s Critical Infrastructure Protection Board through Executive Order 13231. The purpose of the Board is to coordinate all government activities related to the protection of information systems and networks supporting critical infrastructures. The Board and the Department of Energy have developed the non-prescriptive twenty-one (21) steps to improve cybersecurity of Supervisory Control and Data Acquisition (SCADA) networks [2].
@@ -94,7 +94,7 @@ Programmable Logic Controller (PLC). A PLC is a self-contained computing device 
 
 ## SCADA -- Programmable Automation Controller
 
-
+![Programmable Automatino Controller](https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2018/04/PAC-Applications-Opto22-768x717.jpg)
 
 <!--
 
@@ -164,6 +164,9 @@ Operation Management. This level includes the systems that are tasked to carry o
 
 ## ISA95 -- Operation Business Management
 
+
+* Business Managment Framework
+* Centered around planning and resource management
 <!--
 
 Operation Business Management. All business-related activities and solutions, such as Enterprise Resource Planning (ERP) systems and Business Intelligence (BI) systems, are found at this level. Primarily, the software and hardware systems at this level aStouffer, K. V. Pilitteri, S. Lightman, M. Abrams, and A. Hahn, “Guide to Industrial Control Systems (ICS) Security.” NIST Special Publication 800-82rev2. National Institute of Standards and Technology, U.S. Department of Commerce. Website: http://dx.doi.org/10.6028/NIST.SP.800-82r2. May, 2015.
@@ -183,9 +186,10 @@ Note: Copy of the document is found in the resources folder.re installed to prov
 * Y. Maccarana, A. Cologni and F. Previdi, "Design of a HTML5 SCADA system," 2016 IEEE 2nd International Forum on Research and Technologies for Society and Industry Leveraging a better tomorrow (RTSI), Bologna, 2016, pp. 1-5.
 * B. Atlagić, M. Čokić and M. Šagi, "Concept of a SCADA system designed for education and research," 2014 22nd Telecommunications Forum Telfor (TELFOR), Belgrade, 2014, pp. 1047-1050.
 
-## References
 
 <!--
+
+## References
 
 * [1] President’s Commission on Critical Infrastructure Protection. “Critical Foundations-Protecting America’s Infrastructures.” Website: http://www.fas.org/sgp/library/pccip.pdf.
 * [2] President’s Critical Infrastructure Protection Board and the Department of Energy “21 Steps to Improve Cyber Security of SCADA Networks.” Website:   http://www.oe.netl.doe.gov/docs/prepare/21stepsbooklet.pdf

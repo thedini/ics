@@ -21,7 +21,7 @@ top-level-division: chapter
 
 ![Boom](boom.jpeg)
 
-On August 7, 2008 it was claimed a cyber attack led to an explosion on the Kaku_Tbilisi-Ceyhan (BTC) pipeline in turkey. It was reported that two men in black uniforms had been walking around the pipline days before the explosion. It was said that the attack was carried out over internet connected IP cameras using some "technical expolit" to the devices software and the attackes pivioted to the control center disabled alarms and then overpressurized the pipline. The attackers followed to delete any camera footage. An "anonymous U.S. intelligence offical" attributed the attack to Russia.
+On August 7, 2008 it was claimed a cyber attack led to an explosion on the Kaku_Tbilisi-Ceyhan (BTC) pipeline in Turkey. It was reported that two men in black uniforms had been walking around the pipline days before the explosion. It was said that the attack was carried out over internet connected IP cameras using some "technical expolit" to the devices software and the attackes pivioted to the control center disabled alarms and then overpressurized the pipline. The attackers followed to delete any camera footage. An "anonymous U.S. intelligence offical" attributed the attack to Russia.
 
 [As reported by Bloomberg](https://www.bloomberg.com/news/articles/2014-12-10/mysterious-08-turkey-pipeline-blast-opened-new-cyberwar)
 

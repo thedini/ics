@@ -9,7 +9,7 @@ import pathlib
 import git
 from pathlib import Path
 
-# enable user to create and input to a working directory 
+# enable user to create and input to a working directory
 path = str(sys.argv[1])
 destination  = str(sys.argv[2])
 index_page = str(sys.argv[3])
@@ -78,7 +78,7 @@ def powerpoint(file):
     newfile = file.with_suffix('')
     newfile = newfile.name
     print(f"{destination}/{newfile}_{short_sha}.{extension}")
-    pypandoc.convert_file(os.fspath(file), medium, outputfile=f"{destination}/{newfile}_{short_sha}.{extension}")
+    pypandoc.convert_file(os.fspath(file), medium, outputfile=f"{destination}/{newfile}_{short_sha}.{extension}", extra_args=['--resource-path=class/images/'])
     return
 
 # pdf presentation function
@@ -90,7 +90,7 @@ def beamer(file):
     theme =  "AnnArbor"
     color = "crane"
     print(f"{destination}/{newfile}_{short_sha}.{extension}")
-    pypandoc.convert_file(os.fspath(file), medium, outputfile=f"{destination}/{newfile}_{short_sha}.{extension}", extra_args=['-V', f'colortheme:{color}', '-V', 'urlcolor=cyan'])
+    pypandoc.convert_file(os.fspath(file), medium, outputfile=f"{destination}/{newfile}_{short_sha}.{extension}", extra_args=['-V', f'colortheme:{color}', '-V', 'urlcolor=cyan', '--resource-path=class/images/'])
     return
 
 # pdf handout function
@@ -105,7 +105,7 @@ def old_handout(file):
     data = data.replace("<!--", "")
     data = data.replace("-->", "")
     print(f"{destination}/{newfile}_handout_{short_sha}.{extension}")
-    pypandoc.convert_text(data, medium, format='md', outputfile=f"{destination}/{newfile}_handout_{short_sha}.{extension}", extra_args=['-V', 'urlcolor=cyan'])
+    pypandoc.convert_text(data, medium, format='md', outputfile=f"{destination}/{newfile}_handout_{short_sha}.{extension}", extra_args=['-V', 'urlcolor=cyan', '--resource-path=class/images/'])
     return
 
 # pdf handout function
@@ -122,7 +122,7 @@ def handout(file):
     data = data.replace("<!--", "")
     data = data.replace("-->", "")
     print(f"{destination}/{newfile}_handout_{short_sha}.{extension}")
-    pypandoc.convert_text(data, medium, format='md', outputfile=f"{destination}/{newfile}_handout_{short_sha}.{extension}", extra_args=['-V', 'urlcolor=cyan', '--data-dir=.', '--template=eisvogel.latex', '--from=markdown+yaml_metadata_block+raw_html', '--table-of-contents', '--toc-depth=6', '--highlight-style=breezedark', '--number-sections'])
+    pypandoc.convert_text(data, medium, format='md', outputfile=f"{destination}/{newfile}_handout_{short_sha}.{extension}", extra_args=['-V', 'urlcolor=cyan', '--data-dir=.', '--resource-path=class/images/', '--template=eisvogel.latex', '--from=markdown+yaml_metadata_block+raw_html', '--table-of-contents', '--toc-depth=6', '--highlight-style=breezedark', '--number-sections'])
     return
 
 # HTML handout function
