@@ -1,7 +1,7 @@
 ---
 title: "Cyber Physical Systems"
 author: "Constantine Macris"
-date: "TBD"
+date: "15SEPT2021"
 subject: "Industrial Control System Hardware -- MTU/RTU"
 subtitle: "Class 2-2"
 titlepage: true
@@ -41,7 +41,7 @@ Consider the following questions:
 * Facilitates a two-way data communication and control of field devices
 * Two basic components: a Human Machine Interface (HMI) and a Communication Controller
 
-![MTU](../MTU.png)
+![MTU](MTU.png)
 
 <!--
 
@@ -77,7 +77,7 @@ The RTU on the right is controlled by a 900-Mhz radio transceiver.
 
 ## RTU
 
-![RTU](../RTU.png)
+![RTU](RTU.png)
 
 ## RTU Functions
 

@@ -43,7 +43,7 @@ Consider the following questions:
 * Designed to automate the functions of relay logic systems.
 * Developed to address the issue of relay system failure that is frequently caused by overheating physical contacts.
 
-![PLC](../PLC.png)
+![PLC](PLC.png)
 <!--
 
 A Programmable Logic Controller (PLC) is a self-contained computing device that is geared mostly for industrial control. It is programmed to realize the various functions required by industrial processes such as robot controls, equipment operations, status diagnostics, etc. The PLC instruction set may include logic, timing, counting, communication, math, input/output (I/O) control. An Ethernet-enabled PLC is shown in the figure below.
@@ -67,7 +67,7 @@ Unlike computers, they cannot handle complex computations due to a limited centr
 
 ## PLC Componenets
 
-![PLC Diagram](images/PLC_diagram.png)
+![PLC Diagram](PLC_diagram.png)
 
 ## PLC Selection Considerations
 
