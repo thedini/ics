@@ -1,7 +1,7 @@
 ---
 title: "Cyber Physical Systems"
 author: "Constantine Macris"
-date: "TBD"
+date: "20SEPT2021"
 subject: "Industrial Control System Hardware -- HMI and Historian"
 subtitle: "Class 2-3"
 titlepage: true
@@ -51,12 +51,28 @@ Human Machine interface (HMI). An ICS is often furnished with an HMI to assist t
 <!--
 Data Historian. Another major component of an ICS is the Data Historian. The Data Historian (also known as Process Historian) is a database management system that stores information pertaining to system events, process variables, equipment statuses, environment variables, and other control information.
 
+-->
+
+## Data Historian applications
+
 Prominent usefulness of a Data Historian is found in the following areas:
+
+* Process control
+* Production management
+* Safety and environment monitor
+* System security management
+<!--
+
+Where:
 
 * Process control. Controlling and monitoring of process variables such as speed, temperature, pressure, flow, etc.
 * Production management. Managing production input and output levels, material and operating costs, equipment capacity and utilization, quality control, and personnel efficiency.
 * Safety and environment monitor. Monitoring of safety processes, alarms and critical events, failure rates, incident and response information, and environmental data.
 * System security management. Manage system security events, monitor data exfiltration, security data collection and analytics, and monitor communication network performance.
+
+-->
+
+## Data Historian applications
 
 Data Historians are typically found in the following industrial and manufacturing applications:
 
@@ -66,6 +82,7 @@ Data Historians are typically found in the following industrial and manufacturin
 * Plant and building energy management
 * Batch and continuous manufacturing processes
 * Cloud data centers
+
 
 A Data Historian may either be an in-house designed and implemented database system or a more robust commercial grade database system built on top of enterprise-grade database management systems such as Microsoft™ SQL Server® or Oracle™ Database. A commercial off-the-shelf database server has a definite advantage over an in-house developed system. These include, among others, the following:
 
