@@ -84,6 +84,19 @@ Data Historians are typically found in the following industrial and manufacturin
 * Cloud data centers
 
 
+## Data Historian Build vs Buy
+
+When opting for a Commercial Off The Shelf (COTS) solution you get:
+
+* Data acquisition interfaces
+* Robust redundancy
+* Efficency and speed
+* Compression
+* Security
+* Standard query
+
+<!--
+
 A Data Historian may either be an in-house designed and implemented database system or a more robust commercial grade database system built on top of enterprise-grade database management systems such as Microsoft™ SQL Server® or Oracle™ Database. A commercial off-the-shelf database server has a definite advantage over an in-house developed system. These include, among others, the following:
 
 * The availability of a data acquisition interface with control system equipment and intelligent electronic devices.
@@ -93,13 +106,17 @@ A Data Historian may either be an in-house designed and implemented database sys
 * The built-in data security through encryption and access control mechanisms.
 * Effective data query and retrieval.
 
-The Data Historian configuration shown below depicts a FactoryTalk® Historian SE Architecture with the FactoryTalk® Directory installed on the Historian server computer. The Data Historian server in this configuration has the Asset Framework, Analysis, Directory, and Data Management services in one computer.
-
 -->
 
 ## Historian
 
 ![FactoryTalk® Data Historian Architecture](images/historian.png)
+
+<!--
+
+The Data Historian configuration shown below depicts a FactoryTalk® Historian SE Architecture with the FactoryTalk® Directory installed on the Historian server computer. The Data Historian server in this configuration has the Asset Framework, Analysis, Directory, and Data Management services in one computer.
+
+-->
 
 ## Readings
 
