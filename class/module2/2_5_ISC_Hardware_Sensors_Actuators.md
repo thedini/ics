@@ -64,15 +64,15 @@ There are various types of sensors ranging from those that are mechanically driv
 
 ## Limit Switch
 
-![Limit Switch](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Eindschakelaar_op_de_Mallegatsluis_in_Gouda.JPG/800px-Eindschakelaar_op_de_Mallegatsluis_in_Gouda.JPG)
+![Limit Switch](limit_switch.jpg)
 
 ## Proximity Sensor
 
-![Proximity Sensor](http://www.matweb.com/services/DI_images/inductive-proximity-sensors.jpg)
+![Proximity Sensor](prox_switch.jpg)
 
 ## Ultrasonic Sensor
 
-![Ultrasonic Sensor](https://www.rockwellautomation.com/content/dam/rockwell-automation/sites/images/products/allenbradley/gl/medlrgprod/873c-ultrasonicsensor-left1-large-312w255h.jpg)
+![Ultrasonic Sensor](ultrasonic.jpg)
 
 ## Actuator
 
@@ -92,17 +92,17 @@ Actuators are mechanical or electro-mechanical devices that provide controlled 
 
 ## Linear Actuator
 
-![Actuator](https://cdn.shopify.com/s/files/1/0061/7735/7891/articles/IMG_4750_12d5c507-9173-4a95-9bab-a9f0bbac4064_1080x.jpg?v=1563641514)
+![Actuator](linear_actuator.jpg)
 
 ## Rotary Actuator
 
-![Rotarty Actuator](https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Schwenkantrieb_auf_klappe.jpg/800px-Schwenkantrieb_auf_klappe.jpg)
+![Rotarty Actuator](rotary_actuator.jpg)
 
 (By HerbstrittM - Own work, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=1670377)
 
 ## Another Rotary Actuator
 
-![Rotary Pneumatic](https://img.hydraulicspneumatics.com/files/base/ebm/hydraulicspneumatics/image/2019/03/hydraulicspneumatics_1882_parker_rp_promo.png?auto=format&fit=crop&h=556&w=1000&q=60)
+![Rotary Pneumatic](rotary_pneumatic.png)
 
 By Bill SErvice - Hydraulics & Pneumatics https://www.hydraulicspneumatics.com/technologies/cylinders-actuators/article/21885216/pneumatic-rotary-actuators-back-to-school)
 
@@ -128,11 +128,11 @@ There are five main types of actuators:
 
 
 ## Hydraulic Actuator
-![Hydraulic Actuator](https://www.savery.co.uk/skin/savery/images/static/systems/cylinders-actuators.jpg)
+![Hydraulic Actuator](actuator.jpeg)
 
 ## Linear Encoder
 
-![Linear Encoder](https://1ugn2l2m3z2y31d4y73c1m5w-wpengine.netdna-ssl.com/wp-content/uploads/2019/10/THK-SHS-LE_Web.jpeg)
+![Linear Encoder](linear_encoder.jpeg)
 
 ## Reading Linear Encoder
 
