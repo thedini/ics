@@ -1,7 +1,7 @@
 ---
 title: "Cyber Physical Systems"
 author: "Constantine Macris"
-date: "TBD"
+date: "22Sept2021"
 subject: "Industrial Control System Hardware -- Switch and Communications"
 subtitle: "Class 2-4"
 titlepage: true
@@ -15,7 +15,7 @@ code-block-font-size: \scriptsize
 top-level-division: chapter
 ---
 
-# Industrial Control System Hardware -- Switches and OCmmunication Adapters
+# Industrial Control System Hardware -- Switches and Communication Adapters
 
 ## Learning Outcomes
 
@@ -23,10 +23,10 @@ Upon completion of this lesson, students should be able to:
 
 * Describe an industrial managed switch.
 * Describe a controller chassis.
-* Describe a communication adaptor.
+* Describe a communication adapter.
 
 
-## Warmup
+## Warm up
 
 Consider the following questions:
 
@@ -48,7 +48,7 @@ An industrial managed switch helps alleviate the burden of the ever-increasing d
 
 ## Industrial Managed Switch
 
-![Managed Switch](images/managed_switch.png)
+![Managed Switch](managed_switch.png)
 
 ## Industrial Managed Switch Features
 
@@ -84,11 +84,11 @@ In order to accommodate diverse communication protocols, a chassis-based control
 
 ## Multiplue Device Configuration
 
-![Multiple Device Configuration](images/multiple_device_config.png)
+![Multiple Device Configuration](multiple_device_config.png)
 
 ## Multiple Device Schematic
 
-![Multi Device Schematic](images/multi_schematic.png)
+![Multi Device Schematic](multi_schematic.png)
 
 <!--
 
@@ -104,7 +104,7 @@ A schematic diagram depicting multiple devices connected on multiple networks is
 
 ## Module Controller Adapter
 
-![Modular Controller Adapter](images/modular_controller_adapter.png)
+![Modular Controller Adapter](modular_controller_adapter.png)
 
 <!--
 

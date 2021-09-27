@@ -36,7 +36,7 @@ top-level-division: chapter
 * Purpose is to assist an operator to efficiently monitor and control the process activities and equipment
 * It provides visual, audio, and text alarms to initiate an alert on the critical status of the system
 
-![HMI](images/HMI2.jpg)
+![HMI](../images/HMI2.jpg)
 
 <!--
 Human Machine interface (HMI). An ICS is often furnished with an HMI to assist the operator to efficiently monitor and control the process activities and equipment. To supplement this function, an HMI provides visual, audio, and text alarms to initiate an alert on the critical status of the system
@@ -110,7 +110,7 @@ A Data Historian may either be an in-house designed and implemented database sys
 
 ## Historian
 
-![FactoryTalk® Data Historian Architecture](images/historian.png)
+![FactoryTalk® Data Historian Architecture](../images/historian.png)
 
 <!--
 
