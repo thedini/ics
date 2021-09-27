@@ -100,7 +100,7 @@ Actuators are mechanical or electro-mechanical devices that provide controlled 
 
 (By HerbstrittM - Own work, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=1670377)
 
-## One More
+## Another Rotary Actuator
 
 ![Rotary Pneumatic](https://img.hydraulicspneumatics.com/files/base/ebm/hydraulicspneumatics/image/2019/03/hydraulicspneumatics_1882_parker_rp_promo.png?auto=format&fit=crop&h=556&w=1000&q=60)
 
@@ -118,7 +118,7 @@ By Bill SErvice - Hydraulics & Pneumatics https://www.hydraulicspneumatics.com/t
 
 There are five main types of actuators:
 
-* Hydrauli - This type of actuator uses hydraulic energy for controlling motion. It relies on the principle of fluid compression to generate the necessary force. It typically consists of a hollow cylinder tube filled with fluid, a piston, and a rod. The drawback of this type of actuator is in its inability to produce an accelerated motion. Figure 16 depicts a schematic of a hydraulic actuator.
+* Hydraulic - This type of actuator uses hydraulic energy for controlling motion. It relies on the principle of fluid compression to generate the necessary force. It typically consists of a hollow cylinder tube filled with fluid, a piston, and a rod. The drawback of this type of actuator is in its inability to produce an accelerated motion. Figure 16 depicts a schematic of a hydraulic actuator.
 * Pneumatic - This type of actuator uses the energy of compressed air to produce linear or rotary motion. It is mostly used with a valve to quickly open or close a diaphragm to enable the start or stop of the flow of fluid.
 * Electric - In this type of actuator, electrical energy is converted to mechanical force to actuate a device or equipment. Typical applications for this type of actuator are opening and closing dampers, door controls, conveyors, and machine braking mechanism.
 * Thermal/Magnetic - This type of actuator can be controlled through the application of thermal or magnetic energy. It is much lighter and compact compared to the other types. Typical applications include PC board temperature actuator, remote switch controller, micro pumps, door locks, hair dryer cutoff, and motor protector.
@@ -128,6 +128,15 @@ There are five main types of actuators:
 
 
 ## Hydraulic Actuator
+![Hydraulic Actuator](https://www.savery.co.uk/skin/savery/images/static/systems/cylinders-actuators.jpg)
+
+## Linear Encoder
+
+![Linear Encoder](https://1ugn2l2m3z2y31d4y73c1m5w-wpengine.netdna-ssl.com/wp-content/uploads/2019/10/THK-SHS-LE_Web.jpeg)
+
+## Reading Linear Encoder
+
+![](https://www.posic.com/media/catalog/product/cache/fa7f3e4482e94fbc7d672e8522fd9e42/a/p/ap9200l-absolute-linear-encoder-kit.jpg)
 
 ## Reading
 
