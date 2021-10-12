@@ -1,7 +1,7 @@
 ---
 title: "Cyber Physical Systems"
 author: "Constantine Macris"
-date: "TBD"
+date: "12OCT2021"
 subject: "ICS Networks and Protocol -- Deep Packet Inspection"
 subtitle: "Class 3-3"
 titlepage: true
@@ -58,7 +58,7 @@ To be able to perform an effective ICS network traffic analysis, a solid underst
 -->
 ## Modbus Frame
 
-![Modbus Frame]()
+![Modbus Frame](modbus_frame.png)
 
 <!--
 
@@ -83,23 +83,27 @@ The ICS protocol packet suite included with this lesson contains multiple Modbus
 
 ## Modbus TCP ADU Frame
 
-![Modbus TCP ADU Frame]()
+![Modbus TCP ADU Frame](modbus_pdu.png)
 
 ## IEC 60870.5
 
 An open standard that is used for transmission of SCADA telemetry data and control.
 
-![ICE 60870.5 Example]()
+![IEC 60870.5 Example](iec_capture.png)
 
 <!--
 
-IEC 60870.5. As previously discussed, the IEC 60870.5 standard is an open standard that is used for transmission of SCADA telemetry data and control. Figure 19 depicts the ACPI and ASDU components of the packet structure. Figure 20 provides the details of transmission such as control type, code, transmit and receive sequence numbers, and reference descriptions. A careful scrutiny of the information provided would reveal the following information: ASDU type code 50 with reference C_SE_NC_1 (“Set point command, short floating point number”), the APCI is Information type with Transmission sequence number 74 and Receive sequence number 16, the cause of transmission (COT) is 3 (Spontaneous), the Information Object Address (IOA) of 12, and a floating point value of 9.87.     
+IEC 60870.5. As previously discussed, the IEC 60870.5 standard is an open standard that is used for transmission of SCADA telemetry data and control. Figure 19 depicts the ACPI and ASDU components of the packet structure. Figure 20 provides the details of transmission such as control type, code, transmit and receive sequence numbers, and reference descriptions. A careful scrutiny of the information provided would reveal the following information: ASDU type code 50 with reference C_SE_NC_1 (“Set point command, short floating point number”), the APCI is Information type with Transmission sequence number 74 and Receive sequence number 16, the cause of transmission (COT) is 3 (Spontaneous), the Information Object Address (IOA) of 12, and a floating point value of 9.87.
 
 -->
 
+## IEC 60870.5 Packet Detail
+
+![IEC 6070.5 Packet Detail](iec_packet_detail.png)
+
 ## Ethernet/IP
 
-![Ethernet/IP Example]()
+![Ethernet/IP Example](ethernet_ip_)
 
 <!--
 
@@ -109,7 +113,7 @@ Ethernet/IP. A deep packet inspection of an Ethernet/IP packet can be skillfully
 
 ## Ethercat
 
-![Ethercat Example]()
+![Ethercat Example](ethercat_ip_packet_detail.png))
 
 <!--
 
@@ -121,7 +125,7 @@ A snapshot of the details of a captured EtherCAT packet is shown on Figure 22. P
 
 ## Active Learning
 
-Read and write a report on Section 3.10 (EtherCAT) of the following ICS Proctocol and Security paper (located in the resources folder):
+Read and write a respond to Section 3.10 (EtherCAT) of the following ICS Proctocol and Security paper (located in the resources folder) in Teams:
 
 M. H. Collantes and A. L. Padilla, “Protocols and Network Security in ICS Infrastructures” Website: https://www.incibe.es/extfrontinteco/img/File/intecocert/ManualesGuias/incibe_protocol_net_security_ics.pdf. May, 2015.
 
@@ -138,7 +142,7 @@ S. Zamfir, T. Balan, F. Sandu and C. Costache, "Solutions for deep packet inspec
 
 ## References
 
-[1]  Francia, G. A., & Francia, X. P. (2013). Dissecting Industrial Control Systems Protocol for Deep Packet Inspection. 17th Annual Colloquium for Information Systems Security Education (CISSE), (pp. 31-36). Mobile, AL.  
+[1]  Francia, G. A., & Francia, X. P. (2013). Dissecting Industrial Control Systems Protocol for Deep Packet Inspection. 17th Annual Colloquium for Information Systems Security Education (CISSE), (pp. 31-36). Mobile, AL.
 
 [2]  Franz, M., & Pothamsetty, V. (2004). ModbusFW Deep Packet Inspection for Industrial Ethernet. Website: http://blogfranz.googlecode.com/files/franz-niscc-modbusfw-may04.pdf.
 

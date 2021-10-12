@@ -1,7 +1,7 @@
 ---
 title: "Cyber Physical Systems"
 author: "Constantine Macris"
-date: "TBD"
+date: "29SEPT2021"
 subject: "ICS Networks and Protocol -- Wired Network Protocol"
 subtitle: "Class 3-1"
 titlepage: true
@@ -56,10 +56,10 @@ Distributed Network Protocol Version 3 (DNP3). DNP3 is a protocol standard that 
 * There are numerous system architectural configurations for DNP3.
 * A typical multi-drop configuration that includes one master station and multiple outstation devices is shown in the figure below.
 
-![Standard DNP3 Layout]()
+![Standard DNP3 Layout](dnp3_network.png)
 
 <!--
-
+<!--
 DNP3 is a master/slave control system protocol and is an accepted standard by the electric, oil & gas, waste/water, and security industries [7]. There are numerous system architectural configurations for DNP3. A typical multi-drop configuration that includes one master station and multiple outstation devices is shown in Figure 1.
 
 -->
@@ -85,7 +85,7 @@ DNP3 is a four-layer subset of the OSI 7 layer model. The layers are the applica
 * The 2-octet Destination Address specifies which DNP3 device should process the data, and the 2-byte Source Address identifies the DNP3 device sender.
 * The data payload is divided into blocks with each block containing a pair of CRC octets for every 16 data octets except for the last block
 
-![DNP3 Frame]()
+![DNP3 Frame](dnp3_frame.png)
 
 <!--
 
@@ -127,11 +127,6 @@ The Modbus protocol specifies the Protocol Data Unit (PDU), which is comprised b
 
 ## Modbus Function Codes
 
-<!--
-
-A summary of the most important function codes is shown in Table 1. Additional fields such as the address and error-check fields augment the PDU to complete the Application Data Unit (ADU) [10].  
-
-
 | FUNCTION CODE | DESCRIPTION                   |
 |---------------|-------------------------------|
 | 0x01          | Read Coils                    |
@@ -150,7 +145,9 @@ A summary of the most important function codes is shown in Table 1. Additional f
 | 0x16          | Mask Write Register           |
 | 0x17          | Read/Write Multiple Registers |
 
+<!--
 
+A summary of the most important function codes is shown above. Additional fields such as the address and error-check fields augment the PDU to complete the Application Data Unit (ADU) [10].  
 -->
 
 ## IEC 60870.5
@@ -160,16 +157,30 @@ International Electromechanical Commission (IEC) 60870.5
 * Open standard for the transmission of SCADA telemetry control and data.
 * IEC 60870-5-104 is a companion standard which defines the transport of controls and data of a SCADA system over TCP/IP networks.
 
+[IEC Breakdown](https://infosys.beckhoff.com/english.php?content=../content/1033/tcplclibiec870_5_104/html/tcplclibiec870_5_104_telegrammstructure.htm&id)
+
+
 <!--
 
 International Electromechanical Commission (IEC) 60870.5 . The IEC 60870.5 is an open standard for the transmission of SCADA telemetry control and data [7]. Of particular interest in this module is IEC 60870-5-104, a companion standard which defines the transport of controls and data of a SCADA system over TCP/IP networks.
 
 -->
+
+## IEC 60870.5 Videos
+
+* [Video 1](https://www.youtube.com/watch?v=KFIEPXH0XjU)
+* [Video 2](https://www.youtube.com/watch?v=PAhiqTv3FPE)
+* [Video 3](https://www.youtube.com/watch?v=w1DiVR7SJA4)
+* [Video 4](https://www.youtube.com/watch?v=jObhNAQB7k8)
+* [Video 5](https://www.youtube.com/watch?v=vyJ8JrNBnwQ)
+
+
 ## IEC Application Protocol Data Unit
 
-Application Protocl Data Unit (APDU)
+Application Protocol Data Unit (APDU)
 
-![APDU]()
+| Start (0x68) | Length | Control 1 | Control 2 | Control 3 | Control 4 | ASDU |
+|--------------|--------|-----------|-----------|-----------|-----------|------|
 
 <!--
 
@@ -177,25 +188,31 @@ A portion of the generic protocol frame structure of the IEC 60870-5-104 compani
 
 -->
 
-## IEC Control Field Structure
-
-![Control Field Structure]()
 
 <!--
 
-The ASDU structure includes the data unit identifier and the data payload of one or more information objects. The data unit identifier defines the specific type of data, the address determines the identity of data, and the Cause of Transmission (COT). The COT is used to interpret the information received at the destination. The 8-bit wide code types, shown in Table 2, identify some of the 58 groups that are currently defined. Furthermore, information code references, defined in IEC 60870-5-5, are provided in the ASDU. For instance, code type number 9 has reference code M_ME_NA_1 indicating “Measured value, Normalized value.”  Detailed descriptions of all type group and reference codes are found in [7].
+## IEC Control Field Structure
+
+
+
+
+The ASDU structure includes the data unit identifier and the data payload of one or more information objects. The data unit identifier defines the specific type of data, the address determines the identity of data, and the Cause of Transmission (COT). The COT is used to interpret the information received at the destination. The 8-bit wide code types identify some of the 58 groups that are currently defined. Furthermore, information code references, defined in IEC 60870-5-5, are provided in the ASDU. For instance, code type number 9 has reference code M_ME_NA_1 indicating “Measured value, Normalized value.”  Detailed descriptions of all type group and reference codes are found in [7].
 
 -->
 
 ## IEC Code Types
 
-![Table of Code Types]()
+![Table of Code Types](iec_type.png)
 
 <!--
 
 Just like Modbus/TCP is tied to specific port (504), IEC 60870-5-104 is assigned TCP port number 2404. Thus, deciphering and identifying ICS packets, at least for these two protocols, would be much easier by focusing on the port numbers that are being used for communications.
 
 -->
+
+## IEC Code Decoder
+
+![IEC Codes](iec_type_id.png)
 
 ## Common Industrial Protocol
 
@@ -225,7 +242,7 @@ EtherNet/IP. EtherNet/Industrial Protocol (EtherNet/IP), a member of the Common 
 
 ## Ethernet/IP Frame
 
-![Ethernet/IP Frame]()
+![Ethernet/IP Frame](ethernet_ip.png)
 
 <!--
 
@@ -238,7 +255,7 @@ Having a common application layer, DeviceNet, ControlNet and EthernetIP enable m
 
 ## EtherCAT
 
-Ethernet for Control Automatino Technology
+Ethernet for Control Automation Technology
 
 * A real-time Ethernet technology from Beckhoff®.
 * Proprietary fieldbus protocol system
@@ -253,7 +270,7 @@ Ethernet for Control Automation Technology (EtherCAT). EtherCAT is a real-time E
 
 ## EtherCAT Frame
 
-![EtherCAT Frame]()
+![EtherCAT Frame](ethercat.png)
 
 
 <!--
@@ -293,7 +310,7 @@ Profibus. Process Fieldbus (Profibus) is an open fieldbus serial network standar
 -->
 ## Profibus Telegram Structure
 
-![Profibus Telegram]()
+![Profibus Telegram](profibus.png)
 
 <!--
 
@@ -317,9 +334,9 @@ ControlNet. ControlNet is a token-passing bus control network protocol that is b
 
 ## ControlNET MAC Frame
 
-![ControlNet MAC Frame Format]()
+![ControlNet MAC Frame Format](control_net.png)
 
-<!--
+<!--_ne
 
 The Medium Access Control (MAC) frame format that is transmitted on ControlNet is shown in Figure 9. The transmitted data, which could be as many as 510 bytes, is carried by a series of link packets (LPackets). A link packet can either be a Fixed Tag or a Generic Tag. The Fixed Tag LPackets are used for Unconnected Messaging and network administration while the Generic Tag LPackets are used for Connected Messaging. The link data field occupies 506 bytes in the fixed tag and 505 bytes in the generic tag [12].
 

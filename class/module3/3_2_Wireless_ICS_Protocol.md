@@ -1,7 +1,7 @@
 ---
 title: "Cyber Physical Systems"
 author: "Constantine Macris"
-date: "TBD"
+date: "6OCT2021"
 subject: "ICS Networks and Protocol -- Wireless Network Protocol"
 subtitle: "Class 3-2"
 titlepage: true
@@ -20,6 +20,7 @@ top-level-division: chapter
 ## Learning Outcomes
 
 Upon completion of this lesson, the student should be able to:
+
 * Describe the various wireless ICS protocols.
 * Describe the important factors in choosing a wireless ICS architecture.
 * Describe some of the features that distinguishes one protocol from the others.
@@ -43,6 +44,7 @@ Consider the following questions:
 <!--
 
 The wireless variety of ICS protocols and standards includes WirelessHART™, 802.11 (WiFi), Ethernet Radio, 802.16 (Broadband), ISA 100.11a, and WIA-PA. The WirelessHART™, based on the IEEE 802.15.4 technology and released in 2008, has the largest installed base [15]. Choosing the right wireless architecture for ICS can be daunting task and can be influenced by the following factors:
+
 * Scalability. The ICS wireless architecture may start small. However, a provision for future expansion must be in place.
 * Security. It is imperative that security must be one of the primary considerations and not just an after-thought when designing an ICS wireless architecture.
 * Legacy infrastructure. It is important to adapt to the existing communication infrastructure to mitigate a costly transition or conversion.
@@ -84,7 +86,7 @@ WirelessHART™ is mostly used for sensors and actuators, rotating equipment con
 -->
 ## WirelessHART APDU
 
-![WirelessHART APDU]()
+![WirelessHART APDU](wirelesshart_apdu.png)
 
 <!--
 
@@ -94,7 +96,7 @@ The Application Layer Protocol Data Unit (APDU) of the WirelessHART™ is an agg
 
 ## WirlessHART NPDU
 
-![WirelessHART NPDU]()
+![WirelessHART NPDU](wirelesshart_npdu.png)
 
 <!--
 
@@ -109,7 +111,7 @@ The Network Layer PDU (NPDU) consists of the following [19]:
 * a Security Sublayer field consisting of a 1-byte Control field, a 1-byte Counter, and a 1-byte Message Integrity Code (MIC). The Control field specifies the type of security employed. The security type and the Counter field is used by the applicable security algorithm. The MIC field is used to check the data integrity; and
 * an encrypted Transport Layer PDU which encapsulates the APDU (shown in Figure 10).
 
-The WirelessHART™ NPDU is show in Figure 11. The minimum length of the NPDU header is 21 bytes.
+The WirelessHART™ NPDU is show above. The minimum length of the NPDU header is 21 bytes.
 
 -->
 
@@ -131,20 +133,20 @@ IEEE 802.11 (WiFi). The Institute of Electrical and Electronics Engineers (IEEE)
 -->
 ## Wifi Frame Structure
 
-![Wifi IEEE 802.11 Frame]()
+![Wifi IEEE 802.11 Frame](https://www.researchgate.net/profile/Karen-Scarfone/publication/238668444/figure/fig14/AS:484492960899076@1492523531369/3-IEEE-80211-Frame-Format.png)
 
 <!--
 
-The IEEE 802.11 Medium Access Control (MAC) frame structure, as shown in Figure 12, consists of a MAC header, the frame body, and a frame check sequence (FCS). The number of bytes for each field is also depicted. The following discussions provide a detailed description of each of the frame fields.
+The IEEE 802.11 Medium Access Control (MAC) frame structure consists of a MAC header, the frame body, and a frame check sequence (FCS). The number of bytes for each field is also depicted. The following discussions provide a detailed description of each of the frame fields.
 
 -->
 ## Wifi Frame Control
 
-![Wifi Frame Control]()
+![Wifi Frame Control](https://mrncciew.files.wordpress.com/2014/10/cwap-802-11-control-frames-01.png)
 
 <!--
 
-The Frame Control field, shown in Figure 13, contains control information used for defining the type of 802.11 MAC frame and providing information necessary for the following fields to understand how to process the MAC frame [20]. The number of bits in each field is also depicted.
+The Frame Control field,contains control information used for defining the type of 802.11 MAC frame and providing information necessary for the following fields to understand how to process the MAC frame [20]. The number of bits in each field is also depicted.
 
 The following describe the purpose of each of the Frame Control subfield:
 
@@ -168,6 +170,7 @@ The Frame Body field contains the data or information included in either managem
 
 The Frame Check Sequence (FCS) field contains the error-checking information. A cyclic redundancy check (CRC) is used over all the fields of the MAC header and the frame body field to generate the FCS value.
 
+![Frame Types](https://mrncciew.files.wordpress.com/2014/10/cwap-802-11-control-frames-02.png)
 -->
 
 ## Ethernet Radio
@@ -266,7 +269,7 @@ The WIA-PA standard allows either a mesh or star network topology. Before joinin
 
 ## WIA-PA Frame
 
-![WIA-PA Network Layer Packet Frame]()
+ ![WIA-PA Network Layer Packet Frame](wia-pa.png)
 
 ## WIA-PA Referene Model
 
@@ -283,7 +286,7 @@ The WIA-PA standard allows either a mesh or star network topology. Before joinin
 
 ## Active Learning Activity
 
-Read and write a report on the following whitepaper on the comparison of WirelessHART and ISA100.11a:
+Read and write a reaction to the following whitepaper on the comparison of WirelessHART and ISA100.11a:
 
 M. Nixon, “A Comparison of WirelessHART and ISA100.11a,” Emerson Process Management. Website: http://www2.emersonprocess.com/siteadmincenter/PM%20Central%20Web%20Documents/wirelesshart-vs-isa-WP.pdf.  September 23, 2012.
 
