@@ -120,7 +120,7 @@ Zenmap. Zenmap is the graphical interface of nmap. It is still free and open sou
 
 This is an example network we will scan with Zenmap
 
-![Network Layout](network_zenmap.png)
+![Network Layout](zenmap_network.png)
 
 <!--
 
