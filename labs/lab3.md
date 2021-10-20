@@ -17,8 +17,7 @@ top-level-division: chapter
 
 # ICS Network Security -- ICS Reconnaissance
 
-
-Note. This exercise assumes that you are able to install OpenPLC in both the Windows and Debian Linux environment (RaspberryPi). Refer to documentation online for installing OpenPLC on both platforms.
+Note: This exercise assumes that you are able to install OpenPLC in both the Windows and Debian Linux environment (RaspberryPi). Refer to documentation online for installing OpenPLC on both platforms.
 
 Your first task will be to build your network and configure your PLC servers, this including configuration of firewalls.
 
@@ -30,7 +29,7 @@ Lab Environment: Make sure that the OpenPLC program is installed in machines run
 
 View the following network map to guide your network configuration.
 
-![Network Topology](https://www.openplcproject.com/runtime/windows/)
+![Network Topology](lab2_topology.png)
 
 ## Requirements
 
@@ -79,7 +78,7 @@ sudo node server_win.js
 
 ## Test Interface
 
-Open a browser (on each host with OpenPLC installed), with the URL http://localhost:8080, on both of the Windows and the Debian Linux workstations. You should see a window similar to the one shown below.
+Open a browser (on each host with OpenPLC installed), with the URL `http://localhost:8080`, on both of the Windows and the Debian Linux workstations. You should see a window similar to the one shown below.
 
 ![OpenPLC Homescreen](openPLC_home.png)
 
@@ -87,20 +86,18 @@ Open a browser (on each host with OpenPLC installed), with the URL http://localh
 
 Open and use the Zenmap or nmap network reconnaissance and mapping tool to determine the following information:
 
-    1. The IP address of each of the ICS hosts.
-    2. The MAC address of each of the ICS hosts.
-    3. Each of the services and corresponding port that are opened in each hosts.
-    4. The operating system that is running in each host.
-    5. Any other devices on the network
+1. The IP address of each of the ICS hosts.
+2. The MAC address of each of the ICS hosts.
+3. Each of the services and corresponding port that are opened in each hosts.
+4. The operating system that is running in each host.
+5. Any other devices on the network
 
 ## What to Submit
 
-    Submit the following documents:
+Submit a pdf document containing:
 
-        1. A pdf document containing:
-
-            * a description of the network and its function
-            * a snapshot of each of the Zenmap runs with the command and output workspaces; and
-            * a complete and detailed network map of the entire system (including your prior devices); and
-            * a logical diagram of how data and information flows (ports and functions); and
-            * the answer(s) to each of the required information.
+* a description of the network and its function
+* a snapshot of each of the Zenmap runs with the command and output workspaces; and
+* a complete and detailed network map of the entire system (including your prior devices); and
+* a logical diagram of how data and information flows (ports and functions); and
+* the answer(s) to each of the required information.
