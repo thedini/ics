@@ -85,7 +85,7 @@ Open a browser (on each host with OpenPLC installed), with the URL `http://local
 
 ![OpenPLC Homescreen](openPLC_home.png)
 
-## Network Recon
+## Network Assessment
 
 Nessus®, is the vulnerability scanner that will be used to scan the OpenPLC server. Using the steps outlined below, perform a Vulnerability Assessment of the Modbus/TCP ICS machine (Host D) using Nessus® :
 
@@ -98,5 +98,5 @@ Nessus®, is the vulnerability scanner that will be used to scan the OpenPLC ser
 
 Submit a pdf document containing:
 
-    a. a snapshot of the vulnerability scan workspaces; and
-    b. an analysis of the vulnerability scan output.
+a. a snapshot of the vulnerability scan workspaces; and
+b. an analysis of the vulnerability scan output.
