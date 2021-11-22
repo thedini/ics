@@ -35,7 +35,7 @@ top-level-division: chapter
 * Consists of a CPU, storage, and I/O circuits
 * Used for industrial control
 
-![PLC](plc_diagram.png)
+![PLC](PLC_diagram.png)
 
 <!--
 
@@ -82,7 +82,7 @@ Examine If Closed (XIC). This instruction (also called "examine on" or "normally
 -->
 
 
-## Basic Ladder Logic -- XIC
+## Basic Ladder Logic -- XIO
 
 Examin if Opened (XIO)
 
@@ -94,7 +94,7 @@ Examine If Opened (XIO). This instruction (also called "examine off" or "normall
 
 -->
 
-## Basic Ladder Logic -- Outpu Coil
+## Basic Ladder Logic -- Output Coil
 
 Output Coil
 
